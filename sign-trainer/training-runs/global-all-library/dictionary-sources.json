@@ -1,0 +1,78 @@
+﻿[
+  {
+    "id": "asl-lex",
+    "name": "ASL-LEX 2.0",
+    "languages": [
+      "ase"
+    ],
+    "url": "https://asl-lex.org/download.html",
+    "metadataLicense": "CC BY-NC 4.0",
+    "videoLicense": "restricted",
+    "metadataUsableForTemplates": true,
+    "videosUsableForTraining": false,
+    "commercialUseAllowed": false,
+    "status": "metadata-usable-noncommercial",
+    "notes": "Database and visualization excluding sign reference videos are CC BY-NC 4.0. Reference videos may not be saved, displayed, or reused without permission."
+  },
+  {
+    "id": "signwriting-dictionary-library",
+    "name": "SignWriting Dictionary Library",
+    "languages": [
+      "multiple"
+    ],
+    "url": "https://www.signbank.org/dictionaries/",
+    "metadataLicense": "CC BY-SA 3.0 for Sutton Movement Writing / SignWriting images as stated on site",
+    "videoLicense": "not-applicable-or-unknown",
+    "metadataUsableForTemplates": true,
+    "videosUsableForTraining": false,
+    "commercialUseAllowed": true,
+    "status": "review-needed",
+    "notes": "Potential source for written movement notation/templates. Confirm exact coverage and attribution before ingestion."
+  },
+  {
+    "id": "finnish-signbank",
+    "name": "Finnish Signbank",
+    "languages": [
+      "fse",
+      "fss"
+    ],
+    "url": "https://www.kielipankki.fi/tools/signbank/",
+    "metadataLicense": "unknown",
+    "videoLicense": "unknown",
+    "metadataUsableForTemplates": false,
+    "videosUsableForTraining": false,
+    "commercialUseAllowed": false,
+    "status": "permission-needed",
+    "notes": "Lexical database for FinSL and FinSSL. Access/license needs direct verification before template or training use."
+  },
+  {
+    "id": "spreadthesign",
+    "name": "SpreadTheSign",
+    "languages": [
+      "multiple"
+    ],
+    "url": "https://www.spreadthesign.com/",
+    "metadataLicense": "proprietary",
+    "videoLicense": "proprietary",
+    "metadataUsableForTemplates": false,
+    "videosUsableForTraining": false,
+    "commercialUseAllowed": false,
+    "status": "partnership-needed",
+    "notes": "Large multilingual dictionary. Treat as a partnership target, not a scrape/training source."
+  },
+  {
+    "id": "asllvd",
+    "name": "American Sign Language Lexicon Video Dataset",
+    "languages": [
+      "ase"
+    ],
+    "url": "http://www.bu.edu/asllrp/",
+    "metadataLicense": "terms-of-use",
+    "videoLicense": "restricted-no-redistribution",
+    "metadataUsableForTemplates": true,
+    "videosUsableForTraining": "permission-or-terms-dependent",
+    "commercialUseAllowed": false,
+    "status": "terms-review-needed",
+    "notes": "Contains linguistic annotations such as handshapes and articulatory classifications. Video redistribution is not allowed under cited terms."
+  }
+]

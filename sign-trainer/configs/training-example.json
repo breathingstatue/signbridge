@@ -1,0 +1,10 @@
+{
+  "id": "finsl-church-core-pilot",
+  "signLanguageId": "fse",
+  "brailleCodeId": "fi-braille",
+  "inputFeedId": "keypoint-manifest",
+  "outputFeedId": "project-a-language-pack",
+  "vocabularyId": "church-core-fi",
+  "modelFamily": "keypoint_phrase_classifier",
+  "notes": "Example training plan for a Finnish Sign Language church phrase pilot."
+}

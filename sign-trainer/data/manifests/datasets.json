@@ -1,0 +1,17 @@
+{
+  "notes": "Dataset manifests describe consented training data. This starter file intentionally contains no ready datasets.",
+  "datasets": [
+    {
+      "id": "fse-church-core-fi-placeholder",
+      "signLanguageId": "fse",
+      "vocabularyId": "church-core-fi",
+      "clipCount": 0,
+      "signerCount": 0,
+      "phraseCount": 6,
+      "keypointManifest": "",
+      "consentStatus": "not-collected",
+      "reviewStatus": "not-reviewed",
+      "notes": "Placeholder for the first Finnish Sign Language church pilot dataset."
+    }
+  ]
+}

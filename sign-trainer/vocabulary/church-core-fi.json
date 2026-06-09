@@ -1,0 +1,31 @@
+{
+  "id": "church-core-fi",
+  "outputLanguage": "Finnish",
+  "reviewStatus": "not-reviewed",
+  "phrases": [
+    {
+      "id": "AMEN",
+      "text": "Aamen."
+    },
+    {
+      "id": "LET_US_PRAY",
+      "text": "Rukoilkaamme."
+    },
+    {
+      "id": "PEACE_BE_WITH_YOU",
+      "text": "Rauha teille."
+    },
+    {
+      "id": "THANKS_BE_TO_GOD",
+      "text": "Kiitos Jumalalle."
+    },
+    {
+      "id": "PLEASE_STAND",
+      "text": "Nouskaa seisomaan."
+    },
+    {
+      "id": "PLEASE_SIT",
+      "text": "Istukaa."
+    }
+  ]
+}

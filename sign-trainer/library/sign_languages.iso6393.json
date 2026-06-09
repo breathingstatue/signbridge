@@ -1,0 +1,1437 @@
+{
+  "source": "https://iso639-3.sil.org/sites/iso639-3/files/downloads/iso-639-3.tab",
+  "notes": "Generated list of ISO 639-3 entries whose reference names contain 'Sign Language' or 'Signed'. Add community metadata before use.",
+  "languages": [
+    {
+      "id": "ads",
+      "name": "Adamorobe Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "afg",
+      "name": "Afghan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "syy",
+      "name": "Al-Sayyid Bedouin Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "sqk",
+      "name": "Albanian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lsc",
+      "name": "Albarradas Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ajs",
+      "name": "Algerian Jewish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "asp",
+      "name": "Algerian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "jks",
+      "name": "Amami Koniya Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ase",
+      "name": "American Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "aed",
+      "name": "Argentine Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "aen",
+      "name": "Armenian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "asw",
+      "name": "Australian Aborigines Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "asq",
+      "name": "Austrian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "bog",
+      "name": "Bamako Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "bfk",
+      "name": "Ban Khor Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "bqy",
+      "name": "Bengkala Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "dyl",
+      "name": "Bhutanese Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "bvl",
+      "name": "Bolivian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "bzs",
+      "name": "Brazilian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "rib",
+      "name": "Bribri Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "bfi",
+      "name": "British Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "rnb",
+      "name": "Brunca Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "bqn",
+      "name": "Bulgarian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lsb",
+      "name": "Burundian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "csx",
+      "name": "Cambodian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "csc",
+      "name": "Catalan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "cds",
+      "name": "Chadian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "csd",
+      "name": "Chiangmai Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "csg",
+      "name": "Chilean Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "csl",
+      "name": "Chinese Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "csn",
+      "name": "Colombian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "csr",
+      "name": "Costa Rican Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "csq",
+      "name": "Croatia Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "csf",
+      "name": "Cuba Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "cse",
+      "name": "Czech Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "dsl",
+      "name": "Danish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "doq",
+      "name": "Dominican Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "dse",
+      "name": "Dutch Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ecs",
+      "name": "Ecuadorian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "esl",
+      "name": "Egypt Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "eso",
+      "name": "Estonian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "eth",
+      "name": "Ethiopian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "fss",
+      "name": "Finland-Swedish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "fse",
+      "name": "Finnish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "fsl",
+      "name": "French Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "gsg",
+      "name": "German Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "gse",
+      "name": "Ghanaian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "gds",
+      "name": "Ghandruk Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "gss",
+      "name": "Greek Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "gsm",
+      "name": "Guatemalan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lgs",
+      "name": "Guinea-Bissau Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "gus",
+      "name": "Guinean Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "haf",
+      "name": "Haiphong Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "hab",
+      "name": "Hanoi Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "hsl",
+      "name": "Hausa Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "hps",
+      "name": "Hawai'i Sign Language (HSL)",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "hos",
+      "name": "Ho Chi Minh City Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "hds",
+      "name": "Honduras Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "hks",
+      "name": "Hong Kong Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "hsh",
+      "name": "Hungarian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "icl",
+      "name": "Icelandic Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ins",
+      "name": "Indian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "inl",
+      "name": "Indonesian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "iks",
+      "name": "Inuit Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "psc",
+      "name": "Iranian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "isg",
+      "name": "Irish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "isr",
+      "name": "Israeli Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ise",
+      "name": "Italian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "jcs",
+      "name": "Jamaican Country Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "jls",
+      "name": "Jamaican Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "jsl",
+      "name": "Japanese Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "jhs",
+      "name": "Jhankot Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "jos",
+      "name": "Jordanian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "jus",
+      "name": "Jumla Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "xki",
+      "name": "Kenyan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "kvk",
+      "name": "Korean Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "sqx",
+      "name": "Kufr Qassem Sign Language (KQSL)",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "zhk",
+      "name": "Kurdish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lso",
+      "name": "Laos Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lsl",
+      "name": "Latvian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lbs",
+      "name": "Libyan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lls",
+      "name": "Lithuanian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "mzc",
+      "name": "Madagascar Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lws",
+      "name": "Malawian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "xml",
+      "name": "Malaysian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "mdl",
+      "name": "Maltese Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "dsz",
+      "name": "Mardin Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "nsr",
+      "name": "Maritime Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "mre",
+      "name": "Martha's Vineyard Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lsy",
+      "name": "Mauritian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "mfs",
+      "name": "Mexican Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "rsm",
+      "name": "Miriwoong Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ehs",
+      "name": "Miyakubo Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "vsi",
+      "name": "Moldova Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "mzg",
+      "name": "Monastic Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "msr",
+      "name": "Mongolian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "xms",
+      "name": "Moroccan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "mzy",
+      "name": "Mozambican Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ysm",
+      "name": "Myanmar Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "nbs",
+      "name": "Namibian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "nsp",
+      "name": "Nepalese Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "nzs",
+      "name": "New Zealand Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ncs",
+      "name": "Nicaraguan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "nsi",
+      "name": "Nigerian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "nsl",
+      "name": "Norwegian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "okl",
+      "name": "Old Kentish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "pks",
+      "name": "Pakistan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lsp",
+      "name": "Panamanian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "pgz",
+      "name": "Papua New Guinean Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "pys",
+      "name": "Paraguayan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "psg",
+      "name": "Penang Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "prl",
+      "name": "Peruvian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "psp",
+      "name": "Philippine Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "psd",
+      "name": "Plains Indian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "pso",
+      "name": "Polish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "psr",
+      "name": "Portuguese Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "prz",
+      "name": "Providencia Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "psl",
+      "name": "Puerto Rican Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "fcs",
+      "name": "Quebec Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "rms",
+      "name": "Romanian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "rsl",
+      "name": "Russian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "rsn",
+      "name": "Rwandan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "esn",
+      "name": "Salvadoran Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "sdl",
+      "name": "Saudi Arabian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "kgi",
+      "name": "Selangor Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lsw",
+      "name": "Seychelles Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "sgx",
+      "name": "Sierra Leone Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "sls",
+      "name": "Singapore Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lsv",
+      "name": "Sivia Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "svk",
+      "name": "Slovakian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "szs",
+      "name": "Solomon Islands Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "sfs",
+      "name": "South African Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ssp",
+      "name": "Spanish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "sqs",
+      "name": "Sri Lankan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "swl",
+      "name": "Swedish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ssr",
+      "name": "Swiss-French Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "sgg",
+      "name": "Swiss-German Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "slf",
+      "name": "Swiss-Italian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "tss",
+      "name": "Taiwan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "tza",
+      "name": "Tanzanian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "tsy",
+      "name": "Tebul Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "tsq",
+      "name": "Thai Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lsn",
+      "name": "Tibetan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "lst",
+      "name": "Trinidad and Tobago Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "tse",
+      "name": "Tunisian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "tsm",
+      "name": "Turkish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ugn",
+      "name": "Ugandan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ukl",
+      "name": "Ukrainian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "uks",
+      "name": "Urubú-Kaapor Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ugy",
+      "name": "Uruguayan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "vsv",
+      "name": "Valencian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "vsl",
+      "name": "Venezuelan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "wbs",
+      "name": "West Bengal Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "yhs",
+      "name": "Yan-nhaŋu Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ygs",
+      "name": "Yolŋu Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "msd",
+      "name": "Yucatec Maya Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "ysl",
+      "name": "Yugoslavian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "zsl",
+      "name": "Zambian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    },
+    {
+      "id": "zib",
+      "name": "Zimbabwe Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "source": "iso-639-3",
+      "reviewStatus": "not-reviewed",
+      "notes": "Imported from ISO 639-3 registry. Region, output language, and community review must be added locally."
+    }
+  ]
+}

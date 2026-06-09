@@ -1,0 +1,75 @@
+{
+  "notes": "Braille is a writing system with language-specific codes, grades, and local conventions. These seed entries must be reviewed by braille users and local accessibility experts.",
+  "brailleCodes": [
+    {
+      "id": "en-ueb-g1",
+      "name": "Unified English Braille Grade 1",
+      "language": "English",
+      "region": "International",
+      "grade": "grade-1",
+      "screenReaders": ["NVDA", "JAWS", "Narrator", "VoiceOver", "Orca"],
+      "reviewStatus": "not-reviewed",
+      "notes": "Uncontracted English braille seed entry."
+    },
+    {
+      "id": "en-ueb-g2",
+      "name": "Unified English Braille Grade 2",
+      "language": "English",
+      "region": "International",
+      "grade": "grade-2",
+      "screenReaders": ["NVDA", "JAWS", "Narrator", "VoiceOver", "Orca"],
+      "reviewStatus": "not-reviewed",
+      "notes": "Contracted English braille seed entry."
+    },
+    {
+      "id": "fi-braille",
+      "name": "Finnish Braille",
+      "language": "Finnish",
+      "region": "Finland",
+      "grade": "language-code",
+      "screenReaders": ["NVDA", "JAWS", "Narrator", "VoiceOver", "Orca"],
+      "reviewStatus": "not-reviewed",
+      "notes": "Seed entry. Confirm conventions with Finnish braille users."
+    },
+    {
+      "id": "sv-braille",
+      "name": "Swedish Braille",
+      "language": "Swedish",
+      "region": "Sweden and Swedish-speaking communities",
+      "grade": "language-code",
+      "screenReaders": ["NVDA", "JAWS", "Narrator", "VoiceOver", "Orca"],
+      "reviewStatus": "not-reviewed",
+      "notes": "Seed entry. Confirm conventions with local braille users."
+    },
+    {
+      "id": "fr-braille",
+      "name": "French Braille",
+      "language": "French",
+      "region": "Francophone communities",
+      "grade": "language-code",
+      "screenReaders": ["NVDA", "JAWS", "Narrator", "VoiceOver", "Orca"],
+      "reviewStatus": "not-reviewed",
+      "notes": "Seed entry. Confirm grade and contraction conventions locally."
+    },
+    {
+      "id": "de-braille",
+      "name": "German Braille",
+      "language": "German",
+      "region": "German-speaking communities",
+      "grade": "language-code",
+      "screenReaders": ["NVDA", "JAWS", "Narrator", "VoiceOver", "Orca"],
+      "reviewStatus": "not-reviewed",
+      "notes": "Seed entry. Confirm grade and contraction conventions locally."
+    },
+    {
+      "id": "es-braille",
+      "name": "Spanish Braille",
+      "language": "Spanish",
+      "region": "Hispanophone communities",
+      "grade": "language-code",
+      "screenReaders": ["NVDA", "JAWS", "Narrator", "VoiceOver", "Orca"],
+      "reviewStatus": "not-reviewed",
+      "notes": "Seed entry. Confirm regional conventions locally."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "notes": "Default same-local-language routing. The sign language is interpreted into its local written language, then routed through the matching braille code.",
+  "pairings": [
+    {
+      "signLanguageId": "ase",
+      "outputLanguage": "English",
+      "brailleCodeId": "en-ueb-g1",
+      "mode": "same-local-language",
+      "reviewStatus": "not-reviewed",
+      "notes": "American Sign Language -> English text -> Unified English Braille."
+    },
+    {
+      "signLanguageId": "bfi",
+      "outputLanguage": "English",
+      "brailleCodeId": "en-ueb-g1",
+      "mode": "same-local-language",
+      "reviewStatus": "not-reviewed",
+      "notes": "British Sign Language -> English text -> Unified English Braille."
+    },
+    {
+      "signLanguageId": "fse",
+      "outputLanguage": "Finnish",
+      "brailleCodeId": "fi-braille",
+      "mode": "same-local-language",
+      "reviewStatus": "not-reviewed",
+      "notes": "Finnish Sign Language -> Finnish text -> Finnish Braille."
+    },
+    {
+      "signLanguageId": "fss",
+      "outputLanguage": "Swedish",
+      "brailleCodeId": "sv-braille",
+      "mode": "same-local-language",
+      "reviewStatus": "not-reviewed",
+      "notes": "Finland-Swedish Sign Language -> Swedish text -> Swedish Braille."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "fse-please-stand-synthetic",
+  "signLanguageId": "fse",
+  "durationMs": 1000,
+  "frames": [
+    {
+      "timeMs": 0,
+      "hands": {
+        "left": { "x": 0.42, "y": 0.78, "z": 0.0, "handshape": "open" },
+        "right": { "x": 0.58, "y": 0.78, "z": 0.0, "handshape": "open" }
+      }
+    },
+    {
+      "timeMs": 500,
+      "hands": {
+        "left": { "x": 0.42, "y": 0.62, "z": 0.0, "handshape": "open" },
+        "right": { "x": 0.58, "y": 0.62, "z": 0.0, "handshape": "open" }
+      }
+    },
+    {
+      "timeMs": 1000,
+      "hands": {
+        "left": { "x": 0.42, "y": 0.42, "z": 0.0, "handshape": "open" },
+        "right": { "x": 0.58, "y": 0.42, "z": 0.0, "handshape": "open" }
+      }
+    }
+  ]
+}

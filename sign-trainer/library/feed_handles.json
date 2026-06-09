@@ -1,0 +1,66 @@
+{
+  "notes": "Feed handles define integration points between Project B libraries, input data, model training, and Project A output.",
+  "feeds": [
+    {
+      "id": "camera-webview",
+      "kind": "camera",
+      "direction": "input",
+      "protocol": "browser-media-device",
+      "description": "Live camera device exposed by Project A desktop/WebView app.",
+      "config": {
+        "expectedFrames": "video",
+        "projectASelector": "#cameraFeed"
+      }
+    },
+    {
+      "id": "recording-folder",
+      "kind": "video-folder",
+      "direction": "input",
+      "protocol": "local-filesystem",
+      "description": "Folder of consented labeled video recordings.",
+      "config": {
+        "manifest": "data/manifests/recordings.json"
+      }
+    },
+    {
+      "id": "keypoint-manifest",
+      "kind": "keypoint-sequences",
+      "direction": "input",
+      "protocol": "jsonl-manifest",
+      "description": "Pre-extracted hand/body keypoint sequences for training.",
+      "config": {
+        "manifest": "data/manifests/keypoints.jsonl"
+      }
+    },
+    {
+      "id": "project-a-language-pack",
+      "kind": "language-pack",
+      "direction": "output",
+      "protocol": "project-a-json",
+      "description": "Language pack JSON consumed by Project A.",
+      "config": {
+        "targetFolder": "../src/language-packs"
+      }
+    },
+    {
+      "id": "screen-reader-text",
+      "kind": "caption-text",
+      "direction": "output",
+      "protocol": "focused-text-field",
+      "description": "Text output route used by Project A for screen readers and braille displays.",
+      "config": {
+        "projectASelector": "#brailleOutput"
+      }
+    },
+    {
+      "id": "release-folder",
+      "kind": "model-release",
+      "direction": "output",
+      "protocol": "local-filesystem",
+      "description": "Versioned release bundle with model, label map, language pack, and evaluation report.",
+      "config": {
+        "targetFolder": "releases"
+      }
+    }
+  ]
+}

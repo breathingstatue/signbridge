@@ -1,0 +1,31 @@
+{
+  "id": "church-core-en",
+  "outputLanguage": "English",
+  "reviewStatus": "not-reviewed",
+  "phrases": [
+    {
+      "id": "AMEN",
+      "text": "Amen."
+    },
+    {
+      "id": "LET_US_PRAY",
+      "text": "Let us pray."
+    },
+    {
+      "id": "PEACE_BE_WITH_YOU",
+      "text": "Peace be with you."
+    },
+    {
+      "id": "THANKS_BE_TO_GOD",
+      "text": "Thanks be to God."
+    },
+    {
+      "id": "PLEASE_STAND",
+      "text": "Please stand."
+    },
+    {
+      "id": "PLEASE_SIT",
+      "text": "Please sit."
+    }
+  ]
+}

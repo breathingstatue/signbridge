@@ -1,0 +1,20 @@
+{
+  "packs": [
+    {
+      "id": "starter-global",
+      "file": "starter-global.json"
+    },
+    {
+      "id": "asl-church-starter",
+      "file": "asl-church-starter.json"
+    },
+    {
+      "id": "finsl-church-starter",
+      "file": "finsl-church-starter.json"
+    },
+    {
+      "id": "bsl-church-starter",
+      "file": "bsl-church-starter.json"
+    }
+  ]
+}

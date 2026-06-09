@@ -1,0 +1,7 @@
+{
+  "summary": {
+    "plannedJobs": 0,
+    "note": "No neural training is run by this command yet. It produces safe job plans only."
+  },
+  "jobs": []
+}

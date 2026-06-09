@@ -1,0 +1,40 @@
+{
+  "languages": [
+    {
+      "id": "ase",
+      "name": "American Sign Language",
+      "region": "United States and Canada",
+      "outputLanguages": ["English"],
+      "source": "manual-override",
+      "reviewStatus": "not-reviewed",
+      "notes": "Starter registry entry only."
+    },
+    {
+      "id": "bfi",
+      "name": "British Sign Language",
+      "region": "United Kingdom",
+      "outputLanguages": ["English"],
+      "source": "manual-override",
+      "reviewStatus": "not-reviewed",
+      "notes": "Starter registry entry only."
+    },
+    {
+      "id": "fse",
+      "name": "Finnish Sign Language",
+      "region": "Finland",
+      "outputLanguages": ["Finnish"],
+      "source": "manual-override",
+      "reviewStatus": "not-reviewed",
+      "notes": "Starter registry entry only."
+    },
+    {
+      "id": "fss",
+      "name": "Finland-Swedish Sign Language",
+      "region": "Finland",
+      "outputLanguages": ["Swedish", "Finnish"],
+      "source": "manual-override",
+      "reviewStatus": "not-reviewed",
+      "notes": "Starter registry entry only."
+    }
+  ]
+}

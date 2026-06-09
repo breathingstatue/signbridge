@@ -1,0 +1,18 @@
+{
+  "id": "bsl-church-starter",
+  "name": "BSL church starter",
+  "signLanguage": "British Sign Language",
+  "region": "United Kingdom",
+  "outputLanguage": "English",
+  "communityReview": "not-reviewed",
+  "notes": "Placeholder church phrase pack for app testing. A qualified BSL interpreter and Deaf community reviewers must replace these mappings with real model outputs.",
+  "phrases": {
+    "Open_Palm": "Amen.",
+    "Closed_Fist": "[pause]",
+    "Pointing_Up": "God.",
+    "Thumb_Up": "Yes.",
+    "Thumb_Down": "No.",
+    "Victory": "Praise.",
+    "ILoveYou": "I love you."
+  }
+}

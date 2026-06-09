@@ -1,0 +1,23 @@
+{
+  "id": "global-all-library-target",
+  "scope": {
+    "signLanguages": "all-registered",
+    "dictionarySources": "all-tracked",
+    "brailleRouting": "same-local-language-pairings",
+    "inputFeeds": ["recording-folder", "keypoint-manifest"],
+    "outputFeeds": ["project-a-language-pack", "release-folder"]
+  },
+  "execution": {
+    "mode": "readiness-and-job-planning",
+    "runNeuralTraining": false,
+    "runTemplateMatching": false,
+    "allowRestrictedVideos": false,
+    "requireConsentedDatasets": true
+  },
+  "thresholds": {
+    "minClipCount": 500,
+    "minSignerCount": 5,
+    "minPhraseCount": 20
+  },
+  "notes": "Targets the whole current Project B library. This execution only scans readiness and plans jobs for languages with consented datasets."
+}

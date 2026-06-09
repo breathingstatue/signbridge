@@ -1,0 +1,18 @@
+{
+  "id": "finsl-church-starter",
+  "name": "FinSL church starter",
+  "signLanguage": "Finnish Sign Language",
+  "region": "Finland",
+  "outputLanguage": "Finnish",
+  "communityReview": "not-reviewed",
+  "notes": "Placeholder church phrase pack for app testing in Finland. A Finnish Sign Language interpreter and local Deaf/deafblind reviewers must define real vocabulary and output text.",
+  "phrases": {
+    "Open_Palm": "Aamen.",
+    "Closed_Fist": "[tauko]",
+    "Pointing_Up": "Jumala.",
+    "Thumb_Up": "Kyllä.",
+    "Thumb_Down": "Ei.",
+    "Victory": "Kiitos Jumalalle.",
+    "ILoveYou": "Minä rakastan sinua."
+  }
+}

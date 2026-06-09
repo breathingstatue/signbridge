@@ -1,0 +1,18 @@
+{
+  "id": "starter-global",
+  "name": "Starter global church gestures",
+  "signLanguage": "Prototype gesture set",
+  "region": "Global",
+  "outputLanguage": "English",
+  "communityReview": "not-reviewed",
+  "notes": "Uses generic MediaPipe gestures only. This is for testing the braille-output workflow, not real sign-language interpretation.",
+  "phrases": {
+    "Open_Palm": "Amen.",
+    "Closed_Fist": "[pause]",
+    "Pointing_Up": "God.",
+    "Thumb_Up": "Yes.",
+    "Thumb_Down": "No.",
+    "Victory": "Praise.",
+    "ILoveYou": "I love you."
+  }
+}

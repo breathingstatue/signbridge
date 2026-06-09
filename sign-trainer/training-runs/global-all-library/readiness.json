@@ -1,0 +1,2423 @@
+{
+  "thresholds": {
+    "minClipCount": 500,
+    "minSignerCount": 5,
+    "minPhraseCount": 20
+  },
+  "summary": {
+    "registeredSignLanguages": 159,
+    "datasetManifests": 1,
+    "readyLanguages": 0,
+    "blockedLanguages": 159
+  },
+  "languages": [
+    {
+      "signLanguageId": "ads",
+      "signLanguage": "Adamorobe Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "afg",
+      "signLanguage": "Afghan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "syy",
+      "signLanguage": "Al-Sayyid Bedouin Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "sqk",
+      "signLanguage": "Albanian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lsc",
+      "signLanguage": "Albarradas Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ajs",
+      "signLanguage": "Algerian Jewish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "asp",
+      "signLanguage": "Algerian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "jks",
+      "signLanguage": "Amami Koniya Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ase",
+      "signLanguage": "American Sign Language",
+      "region": "United States and Canada",
+      "outputLanguages": [
+        "English"
+      ],
+      "selectedOutputLanguage": "English",
+      "brailleCodeId": "en-ueb-g1",
+      "ready": false,
+      "blockers": [
+        "no dataset manifest"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "aed",
+      "signLanguage": "Argentine Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "aen",
+      "signLanguage": "Armenian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "asw",
+      "signLanguage": "Australian Aborigines Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "asq",
+      "signLanguage": "Austrian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "bog",
+      "signLanguage": "Bamako Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "bfk",
+      "signLanguage": "Ban Khor Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "bqy",
+      "signLanguage": "Bengkala Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "dyl",
+      "signLanguage": "Bhutanese Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "bvl",
+      "signLanguage": "Bolivian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "bzs",
+      "signLanguage": "Brazilian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "rib",
+      "signLanguage": "Bribri Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "bfi",
+      "signLanguage": "British Sign Language",
+      "region": "United Kingdom",
+      "outputLanguages": [
+        "English"
+      ],
+      "selectedOutputLanguage": "English",
+      "brailleCodeId": "en-ueb-g1",
+      "ready": false,
+      "blockers": [
+        "no dataset manifest"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "rnb",
+      "signLanguage": "Brunca Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "bqn",
+      "signLanguage": "Bulgarian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lsb",
+      "signLanguage": "Burundian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "csx",
+      "signLanguage": "Cambodian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "csc",
+      "signLanguage": "Catalan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "cds",
+      "signLanguage": "Chadian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "csd",
+      "signLanguage": "Chiangmai Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "csg",
+      "signLanguage": "Chilean Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "csl",
+      "signLanguage": "Chinese Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "csn",
+      "signLanguage": "Colombian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "csr",
+      "signLanguage": "Costa Rican Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "csq",
+      "signLanguage": "Croatia Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "csf",
+      "signLanguage": "Cuba Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "cse",
+      "signLanguage": "Czech Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "dsl",
+      "signLanguage": "Danish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "doq",
+      "signLanguage": "Dominican Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "dse",
+      "signLanguage": "Dutch Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ecs",
+      "signLanguage": "Ecuadorian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "esl",
+      "signLanguage": "Egypt Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "eso",
+      "signLanguage": "Estonian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "eth",
+      "signLanguage": "Ethiopian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "fss",
+      "signLanguage": "Finland-Swedish Sign Language",
+      "region": "Finland",
+      "outputLanguages": [
+        "Swedish",
+        "Finnish"
+      ],
+      "selectedOutputLanguage": "Swedish",
+      "brailleCodeId": "sv-braille",
+      "ready": false,
+      "blockers": [
+        "no dataset manifest"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "fse",
+      "signLanguage": "Finnish Sign Language",
+      "region": "Finland",
+      "outputLanguages": [
+        "Finnish"
+      ],
+      "selectedOutputLanguage": "Finnish",
+      "brailleCodeId": "fi-braille",
+      "ready": false,
+      "blockers": [],
+      "readyDatasets": [],
+      "blockedDatasets": [
+        {
+          "id": "fse-church-core-fi-placeholder",
+          "sign_language_id": "fse",
+          "vocabulary_id": "church-core-fi",
+          "clip_count": 0,
+          "signer_count": 0,
+          "phrase_count": 6,
+          "keypoint_manifest": "",
+          "consent_status": "not-collected",
+          "review_status": "not-reviewed",
+          "notes": "Placeholder for the first Finnish Sign Language church pilot dataset.",
+          "blockers": [
+            "dataset consentStatus must be consented",
+            "clipCount 0 < 500",
+            "signerCount 0 < 5",
+            "phraseCount 6 < 20",
+            "keypointManifest is missing"
+          ]
+        }
+      ]
+    },
+    {
+      "signLanguageId": "fsl",
+      "signLanguage": "French Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "gsg",
+      "signLanguage": "German Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "gse",
+      "signLanguage": "Ghanaian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "gds",
+      "signLanguage": "Ghandruk Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "gss",
+      "signLanguage": "Greek Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "gsm",
+      "signLanguage": "Guatemalan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lgs",
+      "signLanguage": "Guinea-Bissau Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "gus",
+      "signLanguage": "Guinean Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "haf",
+      "signLanguage": "Haiphong Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "hab",
+      "signLanguage": "Hanoi Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "hsl",
+      "signLanguage": "Hausa Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "hps",
+      "signLanguage": "Hawai'i Sign Language (HSL)",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "hos",
+      "signLanguage": "Ho Chi Minh City Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "hds",
+      "signLanguage": "Honduras Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "hks",
+      "signLanguage": "Hong Kong Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "hsh",
+      "signLanguage": "Hungarian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "icl",
+      "signLanguage": "Icelandic Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ins",
+      "signLanguage": "Indian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "inl",
+      "signLanguage": "Indonesian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "iks",
+      "signLanguage": "Inuit Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "psc",
+      "signLanguage": "Iranian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "isg",
+      "signLanguage": "Irish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "isr",
+      "signLanguage": "Israeli Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ise",
+      "signLanguage": "Italian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "jcs",
+      "signLanguage": "Jamaican Country Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "jls",
+      "signLanguage": "Jamaican Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "jsl",
+      "signLanguage": "Japanese Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "jhs",
+      "signLanguage": "Jhankot Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "jos",
+      "signLanguage": "Jordanian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "jus",
+      "signLanguage": "Jumla Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "xki",
+      "signLanguage": "Kenyan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "kvk",
+      "signLanguage": "Korean Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "sqx",
+      "signLanguage": "Kufr Qassem Sign Language (KQSL)",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "zhk",
+      "signLanguage": "Kurdish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lso",
+      "signLanguage": "Laos Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lsl",
+      "signLanguage": "Latvian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lbs",
+      "signLanguage": "Libyan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lls",
+      "signLanguage": "Lithuanian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "mzc",
+      "signLanguage": "Madagascar Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lws",
+      "signLanguage": "Malawian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "xml",
+      "signLanguage": "Malaysian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "mdl",
+      "signLanguage": "Maltese Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "dsz",
+      "signLanguage": "Mardin Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "nsr",
+      "signLanguage": "Maritime Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "mre",
+      "signLanguage": "Martha's Vineyard Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lsy",
+      "signLanguage": "Mauritian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "mfs",
+      "signLanguage": "Mexican Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "rsm",
+      "signLanguage": "Miriwoong Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ehs",
+      "signLanguage": "Miyakubo Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "vsi",
+      "signLanguage": "Moldova Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "mzg",
+      "signLanguage": "Monastic Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "msr",
+      "signLanguage": "Mongolian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "xms",
+      "signLanguage": "Moroccan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "mzy",
+      "signLanguage": "Mozambican Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ysm",
+      "signLanguage": "Myanmar Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "nbs",
+      "signLanguage": "Namibian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "nsp",
+      "signLanguage": "Nepalese Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "nzs",
+      "signLanguage": "New Zealand Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ncs",
+      "signLanguage": "Nicaraguan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "nsi",
+      "signLanguage": "Nigerian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "nsl",
+      "signLanguage": "Norwegian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "okl",
+      "signLanguage": "Old Kentish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "pks",
+      "signLanguage": "Pakistan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lsp",
+      "signLanguage": "Panamanian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "pgz",
+      "signLanguage": "Papua New Guinean Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "pys",
+      "signLanguage": "Paraguayan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "psg",
+      "signLanguage": "Penang Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "prl",
+      "signLanguage": "Peruvian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "psp",
+      "signLanguage": "Philippine Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "psd",
+      "signLanguage": "Plains Indian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "pso",
+      "signLanguage": "Polish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "psr",
+      "signLanguage": "Portuguese Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "prz",
+      "signLanguage": "Providencia Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "psl",
+      "signLanguage": "Puerto Rican Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "fcs",
+      "signLanguage": "Quebec Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "rms",
+      "signLanguage": "Romanian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "rsl",
+      "signLanguage": "Russian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "rsn",
+      "signLanguage": "Rwandan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "esn",
+      "signLanguage": "Salvadoran Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "sdl",
+      "signLanguage": "Saudi Arabian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "kgi",
+      "signLanguage": "Selangor Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lsw",
+      "signLanguage": "Seychelles Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "sgx",
+      "signLanguage": "Sierra Leone Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "sls",
+      "signLanguage": "Singapore Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lsv",
+      "signLanguage": "Sivia Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "svk",
+      "signLanguage": "Slovakian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "szs",
+      "signLanguage": "Solomon Islands Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "sfs",
+      "signLanguage": "South African Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ssp",
+      "signLanguage": "Spanish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "sqs",
+      "signLanguage": "Sri Lankan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "swl",
+      "signLanguage": "Swedish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ssr",
+      "signLanguage": "Swiss-French Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "sgg",
+      "signLanguage": "Swiss-German Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "slf",
+      "signLanguage": "Swiss-Italian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "tss",
+      "signLanguage": "Taiwan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "tza",
+      "signLanguage": "Tanzanian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "tsy",
+      "signLanguage": "Tebul Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "tsq",
+      "signLanguage": "Thai Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lsn",
+      "signLanguage": "Tibetan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "lst",
+      "signLanguage": "Trinidad and Tobago Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "tse",
+      "signLanguage": "Tunisian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "tsm",
+      "signLanguage": "Turkish Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ugn",
+      "signLanguage": "Ugandan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ukl",
+      "signLanguage": "Ukrainian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "uks",
+      "signLanguage": "Urubú-Kaapor Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ugy",
+      "signLanguage": "Uruguayan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "vsv",
+      "signLanguage": "Valencian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "vsl",
+      "signLanguage": "Venezuelan Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "wbs",
+      "signLanguage": "West Bengal Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "yhs",
+      "signLanguage": "Yan-nhaŋu Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ygs",
+      "signLanguage": "Yolŋu Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "msd",
+      "signLanguage": "Yucatec Maya Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "ysl",
+      "signLanguage": "Yugoslavian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "zsl",
+      "signLanguage": "Zambian Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    },
+    {
+      "signLanguageId": "zib",
+      "signLanguage": "Zimbabwe Sign Language",
+      "region": "Unknown",
+      "outputLanguages": [],
+      "selectedOutputLanguage": "",
+      "brailleCodeId": null,
+      "ready": false,
+      "blockers": [
+        "no dataset manifest",
+        "no matching braille code for output language"
+      ],
+      "readyDatasets": [],
+      "blockedDatasets": []
+    }
+  ]
+}
